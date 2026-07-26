@@ -1,7 +1,7 @@
 # Hi there 👋 I'm Leonardo Macedo
 
 🩻 Radiologic Technologist  
-☢️ MSc Candidate in Radiation Science & Technology  
+☢️ PhD candidate in Radiation Science & Technology  
 💻 Software Developer in training  
 
 ---
